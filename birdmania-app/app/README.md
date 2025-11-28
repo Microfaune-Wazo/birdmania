@@ -1,3 +1,24 @@
+# Install Git LFS to be able to pull checkpoint.pt file
+
+```
+sudo apt update
+
+sudo apt install git-lfs -y
+
+git lfs install
+
+
+# Check installation
+
+git lfs version
+
+
+# Pull the large file
+
+git lfs pull
+
+```
+
 # Audio file to test the app
 
 Download the audio file at this link : https://1drv.ms/u/c/80337011e1bfa3fc/IQCaEygmU6oKRpWMsiFlkl1nAfoiDh2potSM4SSqcyx13Wo?e=JYtjjR 

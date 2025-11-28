@@ -1,0 +1,22 @@
+name: bird
+channels:
+  - conda-forge
+  - pytorch
+  - defaults
+
+dependencies:
+  - python=3.7
+  - librosa=0.8.0
+  - ffmpeg=4.3.1
+  - flask=1.1.2
+  - "jinja2<3"
+  - numpy=1.19.2
+  - pytorch=1.6.0
+  - torchvision=0.7.0
+  - cpuonly
+  - itsdangerous=1.1.0
+  - werkzeug=1.0.1
+  - pip
+  - pip:
+      - boto3==1.16.6
+      - pywebaudioplayer==0.0.5
